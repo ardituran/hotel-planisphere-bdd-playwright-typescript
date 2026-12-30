@@ -6,6 +6,22 @@ Hello, my name is **Idris Ardi**, a QA Engineer. This repository is my practice 
 
 I keep it close to the way I actually work, including the parts that are still rough, so the progress stays visible from one commit to the next.
 
+## Repo card
+
+- **What is this?** A Playwright + TypeScript test suite for the Hotel Planisphere demo booking site, written in Gherkin with `playwright-bdd`.
+- **What is it for?** A learning project and portfolio piece. It shows BDD scenarios, page objects, test data with Faker, and an Allure report from CI.
+- **How does it run?** `npm install`, `npx playwright install`, copy `.env.template` to `.env` and fill it, then run `npm test`.
+- **What do I need?** Node.js 18 or newer, npm, Git, and two preset accounts from the demo site (one Premium, one Normal).
+- **What are the limits?** Chromium only. Some methods use `any`, the base URL is hardcoded in places, and negative cases are still few.
+
+### Frequently asked questions
+
+**Why does `npx playwright test` find nothing to run?** The scenarios are Gherkin files in `features/`. `npm test` runs `bddgen` first to turn them into real tests. Always start with `npm test`.
+
+**Where do the login values come from?** From `.env`, which is not in git. Copy `.env.template` to `.env` and fill the four `PRESET_*` values from the "Preset users" table at the bottom of the demo site.
+
+**Can I use an AI assistant on this repo?** Yes. Read [docs/maintain-with-ai.md](docs/maintain-with-ai.md) first. It lists ready-to-paste prompts and the files an AI must not touch.
+
 ## About me
 
 - 10+ years in manual and exploratory testing, working in Agile teams with developers, product managers, and business stakeholders.
@@ -80,7 +96,7 @@ npm run lint          # check the code
 - `steps/` - the code behind each Gherkin step.
 - `pages/` - page objects. Locators and actions for each page.
 - `utils/` - `DataHelper.ts` for test data and plan rules.
-- `docs/` - setup guide, learning notes, manual test cases, and git rules.
+- `docs/` - setup guide, install guide, how it works, learning notes, manual test cases, git rules, and the AI guide.
 - `.github/workflows/` - CI setup for GitHub Actions.
 
 ## My workflow
@@ -104,6 +120,11 @@ This is the order I follow for every new task:
 
 ## My notes and test cases
 
+- [Setup guide](docs/setup.md) - setup from zero, in Indonesian, step by step, with the errors that show up most often.
+- [Install guide](docs/install.md) - the short English version of the setup steps.
+- [How it works](docs/how-it-works.md) - what is tested, how one run flows, and how to read a red run, in simple English.
+- [Cara kerja repo](docs/cara-kerja-id.md) - cara pasang dan cara kerja repo dalam bahasa Indonesia casual.
+- [Maintain with AI](docs/maintain-with-ai.md) - how to change this repo with an AI assistant, with prompts and rules.
 - [Learning notes](docs/learning-notes.md) - what I learned, my mistakes, and my study plan. I wrote this in Indonesian because it is my personal notebook.
 - [Manual test cases](docs/manual-test-cases.md) - my manual test cases and where each one is automated.
 - [Git rules](docs/git-rules.md) - branch naming, commit message style, and what I run before a pull request.
