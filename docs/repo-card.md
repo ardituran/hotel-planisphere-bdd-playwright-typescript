@@ -23,7 +23,7 @@ Repo overview, FAQ, and docs index kept out of [README.md](../README.md).
 - [Setup guide](setup.md) - setup from zero, in Indonesian, step by step, with the errors that show up most often.
 - [Install guide](install.md) - the short English version of the setup steps.
 - [How it works](how-it-works.md) - what is tested, how one run flows, and how to read a red run, in simple English.
-- [Cara kerja repo](cara-kerja-id.md) - cara pasang dan cara kerja repo dalam bahasa Indonesia casual.
+- [Cara kerja repo](how-it-works-id.md) - cara pasang dan cara kerja repo dalam bahasa Indonesia casual.
 - [Maintain with AI](maintain-with-ai.md) - how to change this repo with an AI assistant, with prompts and rules.
 - [Learning notes](learning-notes.md) - what I learned, my mistakes, and my study plan. I wrote this in Indonesian because it is my personal notebook.
 - [Manual test cases](manual-test-cases.md) - my manual test cases and where each one is automated.
